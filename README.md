@@ -8,7 +8,7 @@ NAMS of Ukraine, Kyiv.
 
 **Research / Дослідження:** [tuberculosis pathomorphology](https://github.com/PKuzyk/tuberculosis-pathomorphology)
 
-**Recent publication / Остання публікація:** Kuzyk PV, Dibrova VA. Spatial morphology
+**Recent publication / Нещодавня публікація:** Kuzyk PV, Dibrova VA. Spatial morphology
 of the tuberculous granuloma: architecture, cellular composition and molecular
 interactions. Morphologia. 2026;20(3):16-23.
 [doi: 10.26641/1997-9665.2026.3.16-23](https://doi.org/10.26641/1997-9665.2026.3.16-23)
